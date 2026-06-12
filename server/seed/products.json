@@ -1,0 +1,114 @@
+[
+  {
+    "id": "snk-001",
+    "name": "Tênis Runner X",
+    "brand": "Nike",
+    "price": 399.90,
+    "sizes": [
+      { "size": 38, "stock": 3 },
+      { "size": 39, "stock": 0 },
+      { "size": 40, "stock": 5 },
+      { "size": 41, "stock": 2 },
+      { "size": 42, "stock": 0 }
+    ],
+    "image": "/images/snk-001.jpg"
+  },
+  {
+    "id": "snk-002",
+    "name": "Air Zoom Pulse",
+    "brand": "Nike",
+    "price": 899.90,
+    "sizes": [
+      { "size": 39, "stock": 4 },
+      { "size": 40, "stock": 6 },
+      { "size": 41, "stock": 0 },
+      { "size": 42, "stock": 3 },
+      { "size": 43, "stock": 1 }
+    ],
+    "image": "/images/snk-002.jpg"
+  },
+  {
+    "id": "snk-003",
+    "name": "Ultraboost Light",
+    "brand": "Adidas",
+    "price": 1199.90,
+    "sizes": [
+      { "size": 38, "stock": 2 },
+      { "size": 39, "stock": 5 },
+      { "size": 40, "stock": 4 },
+      { "size": 41, "stock": 7 },
+      { "size": 42, "stock": 2 }
+    ],
+    "image": "/images/snk-003.jpg"
+  },
+  {
+    "id": "snk-004",
+    "name": "Forum Low",
+    "brand": "Adidas",
+    "price": 599.90,
+    "sizes": [
+      { "size": 37, "stock": 1 },
+      { "size": 38, "stock": 4 },
+      { "size": 39, "stock": 0 },
+      { "size": 40, "stock": 3 },
+      { "size": 41, "stock": 2 }
+    ],
+    "image": "/images/snk-004.jpg"
+  },
+  {
+    "id": "snk-005",
+    "name": "Chuck 70 Hi",
+    "brand": "Converse",
+    "price": 379.90,
+    "sizes": [
+      { "size": 38, "stock": 6 },
+      { "size": 39, "stock": 6 },
+      { "size": 40, "stock": 6 },
+      { "size": 41, "stock": 6 },
+      { "size": 42, "stock": 6 }
+    ],
+    "image": "/images/snk-005.jpg"
+  },
+  {
+    "id": "snk-006",
+    "name": "Old Skool",
+    "brand": "Vans",
+    "price": 459.90,
+    "sizes": [
+      { "size": 37, "stock": 2 },
+      { "size": 38, "stock": 3 },
+      { "size": 39, "stock": 4 },
+      { "size": 40, "stock": 5 },
+      { "size": 41, "stock": 0 },
+      { "size": 42, "stock": 2 }
+    ],
+    "image": "/images/snk-006.jpg"
+  },
+  {
+    "id": "snk-007",
+    "name": "Suede Classic",
+    "brand": "Puma",
+    "price": 349.90,
+    "sizes": [
+      { "size": 39, "stock": 3 },
+      { "size": 40, "stock": 0 },
+      { "size": 41, "stock": 4 },
+      { "size": 42, "stock": 5 }
+    ],
+    "image": "/images/snk-007.jpg"
+  },
+  {
+    "id": "snk-008",
+    "name": "574 Legacy",
+    "brand": "New Balance",
+    "price": 699.90,
+    "sizes": [
+      { "size": 40, "stock": 1 },
+      { "size": 41, "stock": 3 },
+      { "size": 42, "stock": 4 },
+      { "size": 43, "stock": 2 },
+      { "size": 44, "stock": 5 }
+    ],
+    "image": "/images/snk-008.jpg"
+  }
+]

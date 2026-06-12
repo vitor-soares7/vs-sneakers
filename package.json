@@ -1,0 +1,31 @@
+{
+  "name": "vs-sneakers",
+  "version": "1.0.0",
+  "private": true,
+  "description": "E-commerce de tênis/sneakers 100% local com suíte de testes E2E + API (Playwright) e CI no GitHub Actions.",
+  "scripts": {
+    "dev": "concurrently -k \"npm:dev:server\" \"npm:dev:web\"",
+    "dev:server": "node server/index.js",
+    "dev:web": "vite",
+    "build:web": "vite build",
+    "test:e2e": "playwright test",
+    "report": "playwright show-report"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.2",
+    "@types/node": "^20.16.11",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.2",
+    "concurrently": "^8.2.2",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.9"
+  }
+}
